@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RE:MIND - Personal Life Management App</title>
+  <style>
+    :root {
+      --bg-top: #f4f7fc;
+      --bg-bottom: #e6eef9;
+      --surface: #ffffff;
+      --text: #182032;
+      --muted: #4a5568;
+      --brand: #2f5bce;
+      --border: #d4def0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 14px 34px rgba(32, 58, 120, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #e8f0ff;
+      color: var(--brand);
+      font-weight: 600;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+    p.lead {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin: 24px 0 28px;
+    }
+    .feature {
+      background: #f8faff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .feature h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--brand);
+    }
+    .feature p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+    .btn-outline {
+      background: #f2f6ff;
+      color: var(--brand);
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <span class="badge">Personal Life Management (Android)</span>
+      <h1>RE:MIND</h1>
+      <p class="lead">
+        RE:MIND is an offline-first personal productivity app that brings your daily schedules,
+        calendar recaps, journal notes, and manual IDR finance tracking into one calm place,
+        with optional private backup to your own Google Drive.
+      </p>
+
+      <div class="grid">
+        <div class="feature">
+          <h3>Jadwal &amp; Alarm Lokal</h3>
+          <p>Catat kegiatan harian lengkap dengan sinkronisasi otomatis ke alarm bawaan HP Android.</p>
+        </div>
+        <div class="feature">
+          <h3>Kalender Lintas Modul</h3>
+          <p>Lihat rekap jadwal, jurnal, dan transaksi keuangan di satu kalender bulanan yang rapi.</p>
+        </div>
+        <div class="feature">
+          <h3>Jurnal &amp; Media</h3>
+          <p>Tulis catatan harian panjang lengkap dengan tag, foto, dan video lampiran.</p>
+        </div>
+        <div class="feature">
+          <h3>Keuangan &amp; Ekspor</h3>
+          <p>Catat pemasukan, pengeluaran, bukti foto, serta ekspor ke CSV dan Excel (.xlsx).</p>
+        </div>
+      </div>
+
+      <p style="font-size: 14px; color: var(--muted); margin: 0;">
+        <strong>Google Drive Sync Privacy:</strong> When you connect Google Drive, RE:MIND only
+        accesses its own hidden app data folder (<code>drive.appdata</code>) inside your personal
+        Google Drive to back up and restore your RE:MIND records. RE:MIND never reads your other
+        Google Drive files and never sells user data.
+      </p>
+
+      <div class="links">
+        <a class="btn btn-primary" href="./privacy.html">Privacy Policy</a>
+        <a class="btn btn-outline" href="./terms.html">Terms of Service</a>
+      </div>
+    </section>
+    <footer>
+      RE:MIND Personal App &middot; Contact: fearundead08@gmail.com
+    </footer>
+  </main>
+</body>
+</html>
